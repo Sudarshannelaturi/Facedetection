@@ -30,7 +30,7 @@ import re
 pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 
 # Load image
-img = Image.open('C:/Users/sudar/Downloads/IMG_20200223_132821.jpg')
+img = Image.open('C:/Users/sudar/Downloads/close.jpg')
 
 # Step 1: Preprocessing
 gray = img.convert('L')  # Grayscale

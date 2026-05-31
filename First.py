@@ -14,7 +14,7 @@ i = 10
 
 for a  in range(i):
     print (f"now Printing: {a}")
-
+print ("Now")
 
 
 
